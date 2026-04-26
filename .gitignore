@@ -1,0 +1,25 @@
+# environments
+venv/
+clip_env/
+.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# data & models
+data/
+checkpoints/
+results/
+
+# large files
+*.pt
+*.h5
+*.ckpt
+*.zip
+*.mp4
+*.png
+*.jpg
+
+# misc
+allfiles.txt
